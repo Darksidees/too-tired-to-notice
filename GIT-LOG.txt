@@ -1,0 +1,5 @@
+7d05843 2026-12-28T14:49:08+00:00 Protocol and analysis code, before running
+2f9db6d 2026-12-28T14:49:09+00:00 First results
+0d0fa12 2026-12-28T14:49:34+00:00 Fix a file-reading bug (stray carriage returns); no result had been produced
+d25d7a9 2026-12-28T14:49:50+00:00 First results
+34ee115 2026-12-28T14:55:42+00:00 Page, exploratory length analysis, download script, deviations
